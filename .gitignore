@@ -1,0 +1,43 @@
+# Ignore Python virtual environment
+backend/venv/
+
+# Ignore secret environment files
+.env
+backend/.env
+frontend/.env
+
+# Ignore Python cache
+backend/__pycache__/
+backend/services/__pycache__/
+
+# Ignore frontend dependencies
+frontend/node_modules/
+
+# Ignore temporary downloads and models
+backend/temp_downloads/
+backend/models/
+
+# Ignore build artifacts
+frontend/build/
+.DS_Store# Ignore Python virtual environment
+backend/venv/
+
+# Ignore secret environment files
+.env
+backend/.env
+frontend/.env
+
+# Ignore Python cache
+backend/__pycache__/
+backend/services/__pycache__/
+
+# Ignore frontend dependencies
+frontend/node_modules/
+
+# Ignore temporary downloads and models
+backend/temp_downloads/
+backend/models/
+
+# Ignore build artifacts
+frontend/build/
+.DS_Store
